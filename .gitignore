@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local database — everyone gets their own, not committed
+*.db
+*.sqlite3
+
+# Logs
+logs/*.log

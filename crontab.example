@@ -1,0 +1,9 @@
+# Scheduling via system cron (an alternative to scheduler.py).
+# To install:  crontab -e   then paste the line below with your own paths.
+#
+# Every 5 minutes:
+*/5 * * * * cd /absolute/path/to/pt7-batch-prediction && /usr/bin/python3 batch_predict.py >> logs/cron.log 2>&1
+
+# cron starts with an empty environment and in the home directory, so three
+# things are mandatory: cd into the project folder, the full path to python,
+# and redirecting output to a log file — otherwise failures stay silent.
